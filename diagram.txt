@@ -1,0 +1,13 @@
+Authenticated Smart Doorbell
+============================
+
+   +-----------------+     +-------------------+     +------------------+
+   | Button + RC522  | --> |      ESP32        | --> | Photo + signed l |
+   |   (INPUT)       |     |  (controller)     |     |  (OUTPUT/CLOUD)  |
+   +-----------------+     +-------------------+     +------------------+
+                                   |
+                                   v
+                            Wi-Fi / TLS / MQTT
+                                   |
+                                   v
+                        Backend (Node/Express) --> MongoDB --> Dashboard
